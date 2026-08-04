@@ -52,8 +52,9 @@ footer {
   /* TODO: MODULE_CARDS */
   /* 1. Fill in the required properties. */
   height: 100%;
-  object-fit: cover;
+  /* object-fit: cover; */
   display: flex;
+  /* flex-direction: column; */
   justify-content: center;
   align-items: flex-end;
   overflow: hidden;
@@ -117,18 +118,46 @@ footer {
 /* ================================== */
 /* Adventures grid page CSS */
 /* ================================== */
+.contents {
+  padding: 0;
+  margin: 0;
+  gap: 4px;
+  display: flex;
+  justify-content: flex-start;
+  row-gap: 5px;
+}
 
 .adventure-card {
   /* TODO: MODULE_ADVENTURES_GRID */
   /* 1. Fill in the required properties. */
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  
 }
 .adventure-card img {
   /* TODO: MODULE_ADVENTURES_GRID */
   /* 1. Fill in the required properties. */
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+}
+.adventure-card-text{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  padding: 8px;
 }
 .adventure-card img:hover {
   /* TODO: MODULE_ADVENTURES_GRID */
   /* 1. Fill in the required properties. */
+  filter: brightness(50%);
+  /* transform: scale(1.1); */
+  transition: 0.2s all;
+  border: 8px;
 }
 
 /* ================================== */
