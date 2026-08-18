@@ -12,13 +12,89 @@
 <body>
    <!-- TODO: MODULE_ADVENTURE_DETAILS -->
    <!-- 1. Copy navigation bar HTML from Landing page document -->
+   <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#">QTrip</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+        <ul class="navbar-nav d-flex justify-content-end w-100">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pages/adventures/index.html">Explore</a>
+          </li>
+        </ul>
+      </div>
+  </nav>
 
    <div class="container">
       <div class="content">
           <!-- TOOD: MODULE_ADVENTURE_DETAILS -->
           <!-- 1. Write the child elements as required. -->
           <!-- 2. Remember to use .adventure-card and its related classes. -->
+          <div class="row">
+            <div class="col-12 col-lg-8">
+              <div class="adventure-detail-card mb-3">
+                <div class="row mb-3">
+                  <div class="col-lg-8">
+                    <img class="adventure-card-image" src="/assets/adventures/resort/resort1.jpg" alt="">
+                  </div>
+                  <div class="col-lg-4 d-lg-flex flex-column justify-content-center">
+                    <div>
+                      <img class="adventure-card-image pb-3" src="/assets/adventures/resort/resort2.jpg" alt="">
+                    </div>
+                    <div><img class="adventure-card-image" src="/assets/adventures/resort/resort3.jpg" alt=""></div>
+                  </div>
+                </div>
+                <div>
+                  <h1>Sunshine Resort</h1>
+                  <p>Relax and Unwind yourself</p>
+                </div>
+                <br/>
+                <div class="expereience-content">
+                  <h5>About the Experience</h5>
+                  <p>Chairman's Jade Resort is constructed in the most natural setting for a day out that pleases the senses.
+                    The property is spread over eight acres of land with facilities for both indoor and outdoor adventures. 
+                    Get active in the pool with a game of water polo or try some archery.
+                     For the indoor sort, there are a host of popular games and adventures. If that is not enticing enough head to the gymnasium!</p>
+                </div>
+                <h5>Inclusions</h5>
 
+                     <ul>
+                            <li>Swimming pool access</li>
+                            <li>Outdoor sports - Water Polo, Archery, Tennis, and Zorbing</li>
+                            <li>Indoor games - Indoor Squash, Table Tennis, Carrom, Badminton, Chess, Billiards, and X-Box 360 KINECT</li>
+                            <li>Parking</li>
+                      </ul>
+
+                      <h5>Know before you go</h5>
+
+<ul>
+  <li>Game accessories like balls and shuttlecocks will need to be purchased</li>
+  <li>All adventures and games accessories are subject to availability</li>
+  <li>Nylon swimwear must be worn at all times when using the swimming pool</li>
+  <li>Children must be accompanied by parents or guardians at all times</li>
+  <li>Complimentary entry for children below the height of three feet. A valid photo ID is mandatory to enter the resort</li>
+</ul>
+
+<h5>Not included</h5>
+
+<ul>
+  <li>Swimwear</li>
+  <li>Pickup and drop</li>
+  <li>Towel</li>
+</ul>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <div class="adventure-detail-card" id="reservation">
+                <h3>Sold Out!</h3>
+                <p>This adventure is currently sold out. But therer's a lot more to explore.</p>
+              </div>
+            </div>
+          </div>
       </div>
    </div>
    <footer>
